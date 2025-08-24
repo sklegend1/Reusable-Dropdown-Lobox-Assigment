@@ -1,0 +1,60 @@
+
+$primary: #3b82f6; 
+$border-radius: 12px;
+
+.dropdown {
+  width: 280px;
+  padding: 10px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: $border-radius;
+  background-color: #fff;
+  font-size: 14px;
+  color: #374151;
+  appearance: none; 
+  outline: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:focus {
+    border-color: $primary;
+    box-shadow: 0 0 0 3px rgba($primary, 0.3);
+  }
+}
+
+
+
+
+
+.dropdown option {
+  padding: 12px;
+  border-radius: 8px;
+
+  &:checked {
+    background-color: rgba($primary, 0.1);
+    color: $primary;
+    font-weight: 600;
+  }
+}
+
+
+.option-input {
+  width: 250px;
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: $border-radius;
+  font-size: 14px;
+  outline: none;
+
+  &:focus {
+    border-color: $primary;
+    box-shadow: 0 0 0 3px rgba($primary, 0.3);
+  }
+}
+
+.selected-preview {
+  display: flex;
+  align-items: center;
+  padding: 10px 14px;
+  font-size: 14px;
+}
